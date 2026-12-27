@@ -1,0 +1,52 @@
+{
+  "project": "Water Leak Repair Split-Incentive Lab",
+  "audience": "Owners and occupants in four consenting building pairs",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "The pilot plan specifies a six-week observation period. Calendar dates and local priority months await partner confirmation.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    6
+  ],
+  "demographics": {
+    "source": "PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target roles",
+        "categories": [
+          {
+            "label": "Building owners",
+            "percent": null
+          },
+          {
+            "label": "Building occupants",
+            "percent": null
+          },
+          {
+            "label": "Qualified service contact",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Setting",
+        "categories": [
+          {
+            "label": "Four consenting building pairs",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
